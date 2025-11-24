@@ -1,0 +1,84 @@
+.filterContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-top: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.stats {
+  color: #666;
+  font-size: 14px;
+}
+
+.count {
+  font-weight: 500;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.filterButton {
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.filterButton:hover {
+  border-color: #4a90e2;
+  color: #4a90e2;
+}
+
+.filterButton.active {
+  background: #4a90e2;
+  color: white;
+  border-color: #4a90e2;
+}
+
+.clearSection {
+  min-width: 120px;
+  text-align: right;
+}
+
+.clearButton {
+  padding: 8px 16px;
+  background: transparent;
+  border: none;
+  color: #e74c3c;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.clearButton:hover {
+  color: #c0392b;
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .filterContainer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .stats,
+  .clearSection {
+    text-align: center;
+  }
+
+  .filters {
+    justify-content: center;
+  }
+}
