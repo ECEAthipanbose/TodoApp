@@ -1,0 +1,63 @@
+.todo-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: #f8f9fa;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+}
+
+.filters-left,
+.filters-right {
+  flex: 1;
+}
+
+.filters-right {
+  text-align: right;
+}
+
+.filters-center {
+  display: flex;
+  gap: 8px;
+}
+
+.items-count {
+  color: #666;
+  font-weight: 500;
+}
+
+.filter-button {
+  padding: 6px 12px;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.filter-button:hover {
+  background-color: #e9ecef;
+}
+
+.filter-button.active {
+  border-color: #007bff;
+  color: #007bff;
+  background-color: #e3f2fd;
+}
+
+.clear-completed-button {
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.clear-completed-button:hover {
+  color: #dc3545;
+}
